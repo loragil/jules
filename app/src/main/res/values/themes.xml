@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base application theme.
+        For Material Components themes, see https://github.com/material-components/material-components-android/blob/master/docs/getting-started.md
+    -->
+    <style name="Theme.CannabisCessation" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
